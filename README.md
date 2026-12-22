@@ -15,6 +15,7 @@ Validate against a local .cue schema with support for:
 - JSON
 - TOML
 - as well as other related data files 
+- Lightweight inline error messages on offending lines out of the box (configurable via `cueValidator.inlineErrors`)
 
 ## Screenshots
 
@@ -23,9 +24,9 @@ Validate against a local .cue schema with support for:
 ![](./resources/screenshot2.png)
 
 
-## Recommended
+## Settings
 
-Install Error Lens (usernamehw.errorlens) for enhanced error highlighting
+- `cueValidator.inlineErrors` (default: `true`): Show CUE validation errors inline at the end of the offending line. Set to `false` if you prefer Problems-panel-only diagnostics or already use Error Lens.
 
 ## Feature requests
 
